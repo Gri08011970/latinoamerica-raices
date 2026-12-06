@@ -1,0 +1,807 @@
+/* =========================================
+   CONTENIDO CULTURAL REUTILIZABLE
+   ========================================= */
+
+.contenido-cultural {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.cultural-titulo {
+  font-size: clamp(24px, 4vw, 36px);
+  color: var(--selva);
+  text-align: center;
+} 
+
+.cultural-ornamento {
+  text-align: center;
+  color: var(--maiz);
+  letter-spacing: 6px;
+  margin: 14px 0 28px;
+}
+
+/* TEXTOS DE INVESTIGACIÓN */
+
+.cultural-textos {
+  max-width: 800px;
+  margin: auto;
+}
+
+.cultural-textos p {
+  font-size: 16px;
+  line-height: 1.85;
+  margin-bottom: 18px;
+  color: var(--tierra);
+}
+
+/* DATOS GEOGRÁFICOS */
+
+.cultural-datos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.cultural-dato {
+  background: var(--arena);
+  border-left: 4px solid var(--turquesa);
+  border-radius: var(--radio-sm);
+  padding: 18px;
+}
+
+.cultural-dato span {
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--texto-suave);
+}
+
+.cultural-dato strong {
+  display: block;
+  color: var(--selva);
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+/* GALERÍA DE INSTRUMENTOS Y VESTUARIO */
+
+.cultural-galeria {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.cultural-ficha {
+  overflow: hidden;
+  border: 1px solid #D8C9AD;
+  border-radius: var(--radio-md);
+  background: var(--blanco);
+  box-shadow: var(--sombra-suave);
+}
+
+.cultural-ficha-imagen {
+  aspect-ratio: 4 / 3;
+  background: var(--arena);
+  padding: 14px;
+}
+
+.cultural-ficha-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cultural-imagen-pendiente {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: var(--texto-suave);
+}
+
+.cultural-imagen-pendiente span {
+  font-size: 36px;
+}
+
+.cultural-ficha-textos {
+  padding: 20px;
+}
+
+.cultural-tipo {
+  display: inline-block;
+  background: var(--arena);
+  color: var(--selva);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.cultural-ficha h3 {
+  font-size: 25px;
+  color: var(--selva);
+  margin-bottom: 10px;
+}
+
+.cultural-ficha p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.cultural-credito {
+  display: block;
+  font-size: 11px;
+  color: var(--texto-suave);
+  margin-top: 12px;
+}
+
+/* COREOGRAFÍA */
+
+.cultural-coreografia {
+  margin-top: 35px;
+}
+
+.cultural-coreografia h3 {
+  color: var(--selva);
+  font-size: 27px;
+  margin-bottom: 20px;
+}
+
+.cultural-pasos {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cultural-paso {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: var(--arena);
+  padding: 16px;
+  border-radius: var(--radio-md);
+}
+
+.cultural-paso-numero {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--terracota);
+  color: var(--blanco);
+  font-weight: bold;
+}
+
+.cultural-paso p {
+  font-size: 15px;
+}
+
+.cultural-aclaracion {
+  color: var(--texto-suave);
+  font-size: 13px;
+  font-style: italic;
+  margin-top: 18px;
+}
+
+/* RECURSOS AUDIOVISUALES */
+
+.cultural-enlaces {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 28px;
+}
+
+.cultural-enlace {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px;
+  background: var(--arena);
+  border: 1px solid transparent;
+  border-radius: var(--radio-md);
+  color: var(--tierra);
+  transition: var(--transicion);
+}
+
+.cultural-enlace:hover {
+  border-color: var(--terracota);
+  box-shadow: var(--sombra-suave);
+}
+
+.cultural-play {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--terracota);
+  color: var(--blanco);
+}
+
+.cultural-enlace div {
+  flex: 1;
+  min-width: 0;
+}
+
+.cultural-enlace h3 {
+  color: var(--selva);
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.cultural-enlace p {
+  font-size: 13px;
+  color: var(--texto-suave);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .cultural-galeria,
+  .cultural-datos {
+    grid-template-columns: 1fr;
+  }
+
+  .cultural-textos p {
+    font-size: 15px;
+  }
+
+  .cultural-ficha-textos {
+    padding: 16px;
+  }
+
+  .cultural-paso,
+  .cultural-enlace {
+    padding: 12px;
+    gap: 12px;
+  }
+}
+/* ENLACES DE CRÉDITOS FOTOGRÁFICOS */
+
+.cultural-credito {
+  line-height: 1.6;
+}
+
+.cultural-credito a {
+  color: var(--turquesa);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cultural-credito a:hover {
+  color: var(--terracota);
+}
+/* =========================================
+   GALERÍA CULTURAL COMPACTA Y RESPONSIVE
+   ========================================= */
+
+.cultural-galeria {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.cultural-ficha {
+  margin: 0;
+}
+
+.cultural-ficha-imagen {
+  aspect-ratio: 4 / 3;
+  padding: 10px;
+}
+
+.cultural-ficha-textos {
+  padding: 16px;
+}
+
+.cultural-ficha h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.cultural-ficha p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Dos elementos: vestuario femenino y masculino */
+
+.cultural-galeria:has(> .cultural-ficha:nth-child(2):last-child) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+/* Pantallas medianas */
+
+@media (max-width: 1200px) {
+  .cultural-galeria {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Tablets */
+
+@media (max-width: 900px) {
+  .cultural-galeria {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Celulares */
+
+@media (max-width: 600px) {
+  .cultural-galeria,
+  .cultural-galeria:has(> .cultural-ficha:nth-child(2):last-child) {
+    grid-template-columns: 1fr;
+  }
+}
+/* =========================================
+   EXPERIENCIA CULTURAL PANORÁMICA
+   ========================================= */
+
+.contenido-cultural {
+  margin-top: 18px;
+  container-type: inline-size;
+}
+
+.cultural-titulo {
+  font-size: clamp(24px, 3vw, 34px);
+}
+
+.cultural-ornamento {
+  margin: 10px 0 20px;
+}
+
+/* GALERÍA COMPACTA */
+
+.cultural-galeria {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.cultural-ficha {
+  margin: 0;
+  min-width: 0;
+}
+
+.cultural-ficha-imagen {
+  aspect-ratio: 4 / 3;
+  padding: 10px;
+}
+
+.cultural-ficha-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cultural-ficha-textos {
+  padding: 16px;
+}
+
+.cultural-ficha h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.cultural-ficha p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.cultural-credito {
+  overflow-wrap: anywhere;
+}
+
+/* VESTUARIO: DOS FOTOGRAFÍAS */
+
+
+/* DISTRIBUCIÓN SEGÚN LA CANTIDAD DE TARJETAS */
+
+/* Una tarjeta */
+.cultural-galeria:has(> .cultural-ficha:only-child) {
+  grid-template-columns: 1fr;
+  max-width: 500px;
+  margin-inline: auto;
+}
+
+/* Dos tarjetas */
+.cultural-galeria:has(
+  > .cultural-ficha:nth-child(2):last-child
+) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 1000px;
+  margin-inline: auto;
+}
+
+/* Tres tarjetas */
+.cultural-galeria:has(
+  > .cultural-ficha:nth-child(3):last-child
+) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 100%;
+  margin-inline: auto;
+}
+
+
+/* TEXTO CON FOTOGRAFÍA DESTACADA */
+
+.cultural-introduccion-con-imagen {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 30px;
+  margin: 20px 0;
+}
+
+.cultural-introduccion-con-imagen .cultural-textos {
+  max-width: none;
+  margin: 0;
+}
+
+.cultural-introduccion-con-imagen .cultural-textos p {
+  margin-bottom: 14px;
+  line-height: 1.75;
+}
+
+.cultural-imagen-destacada {
+  margin: 0;
+  overflow: hidden;
+  background: var(--arena);
+  border: 1px solid #D8C9AD;
+  border-radius: var(--radio-md);
+}
+
+.cultural-imagen-destacada img {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+}
+
+.cultural-imagen-destacada figcaption {
+  padding: 12px 16px;
+  font-size: 13px;
+  text-align: center;
+  color: var(--tierra);
+}
+
+/* COREOGRAFÍA HORIZONTAL */
+
+.cultural-coreografia {
+  margin-top: 25px;
+}
+
+.cultural-pasos {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.cultural-paso {
+  flex-direction: column;
+  justify-content: flex-start;
+  text-align: center;
+  padding: 16px 12px;
+  gap: 12px;
+}
+
+.cultural-paso p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+/* ADAPTACIÓN AL ANCHO REAL DEL CONTENEDOR */
+
+@container (max-width: 1100px) {
+  .cultural-galeria {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .cultural-pasos {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@container (max-width: 800px) {
+  .cultural-galeria,
+  .cultural-galeria:has(
+    > .cultural-ficha:nth-child(3):last-child
+  ),
+  .cultural-pasos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cultural-introduccion-con-imagen {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+@container (max-width: 480px) {
+  .cultural-galeria,
+  .cultural-pasos,
+  .cultural-galeria:has(
+    > .cultural-ficha:nth-child(2):last-child
+  ),
+  .cultural-galeria:has(
+    > .cultural-ficha:nth-child(3):last-child
+  ) {
+    grid-template-columns: 1fr;
+  }
+
+  .cultural-imagen-destacada img {
+    height: auto;
+    max-height: 300px;
+  }
+}
+
+/* =========================================
+   INSTRUMENTOS INTERACTIVOS
+   ========================================= */
+
+.cultural-ficha {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.cultural-ficha-imagen {
+  overflow: hidden;
+}
+
+.cultural-ficha-imagen img {
+  transition: transform 0.4s ease;
+}
+
+@media (hover: hover) {
+  .cultural-ficha:hover {
+    transform: translateY(-6px);
+    border-color: var(--maiz);
+    box-shadow: 0 12px 28px rgba(48, 76, 60, 0.15);
+  }
+
+  .cultural-ficha:hover .cultural-ficha-imagen img {
+    transform: scale(1.06);
+  }
+}
+
+.cultural-ficha:focus-within {
+  border-color: var(--maiz);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cultural-ficha,
+  .cultural-ficha-imagen img {
+    transition: none;
+  }
+
+  .cultural-ficha:hover,
+  .cultural-ficha:hover .cultural-ficha-imagen img {
+    transform: none;
+  }
+}
+/* GALERÍA AUDIOVISUAL */
+
+.cultural-videos {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(min(100%, 300px), 1fr)
+  );
+  gap: 24px;
+  margin: 30px 0;
+}
+
+.cultural-video {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #f1e5cb;
+  border: 1px solid #d6a13d55;
+  border-radius: 20px;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.cultural-video:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px #304c3c20;
+}
+
+.cultural-video-imagen {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #304c3c;
+}
+
+.cultural-video-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.cultural-video:hover img {
+  transform: scale(1.05);
+}
+
+.cultural-video-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #b95335;
+  color: #fff8e9;
+  font-size: 25px;
+  box-shadow: 0 4px 20px #0004;
+}
+
+.cultural-video-textos {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 12px;
+  padding: 24px;
+  text-align: left;
+}
+
+.cultural-video-categoria {
+  color: #b95335;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.cultural-video-textos h3 {
+  color: #304c3c;
+  font-size: 25px;
+  margin: 0;
+}
+
+.cultural-video-textos p {
+  line-height: 1.6;
+  margin: 0;
+}
+
+.cultural-video-accion {
+  margin-top: auto;
+  padding-top: 12px;
+  color: #304c3c;
+  font-weight: 700;
+}
+/* FUENTES Y CRÉDITOS */
+
+.cultural-fuentes {
+  margin: 36px 0 20px;
+  background: #faf6eb;
+  border: 1px solid #d6a13d55;
+  border-radius: 16px;
+  text-align: left;
+  overflow: hidden;
+}
+
+.cultural-fuentes summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.cultural-fuentes summary::-webkit-details-marker {
+  display: none;
+}
+
+.cultural-fuentes summary::after {
+  content: "+";
+  margin-left: auto;
+  color: #304c3c;
+  font-size: 26px;
+}
+
+.cultural-fuentes[open] summary::after {
+  content: "−";
+}
+
+.cultural-fuentes-icono {
+  font-size: 28px;
+}
+
+.cultural-fuentes summary strong {
+  display: block;
+  color: #304c3c;
+  font-size: 20px;
+}
+
+.cultural-fuentes summary small {
+  display: block;
+  margin-top: 5px;
+  color: #746859;
+  font-size: 13px;
+}
+
+.cultural-fuentes-lista {
+  padding: 8px 24px 24px;
+}
+
+.cultural-fuente {
+  padding: 14px 0;
+  border-top: 1px solid #d6a13d33;
+}
+
+.cultural-fuente a {
+  color: #304c3c;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cultural-fuente a:hover {
+  text-decoration: underline;
+}
+
+.cultural-fuente p {
+  margin: 6px 0 0;
+  color: #746859;
+  font-size: 13px;
+  line-height: 1.6;
+}
+/* AUDIO EXTERNO DE INSTRUMENTOS */
+
+.cultural-audio-externo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 10px;
+  margin: 12px 0;
+  border-radius: 10px;
+  background: #304c3c;
+  color: #fffaf0;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.cultural-audio-externo:hover {
+  background: #41634e;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.cultural-audio-play {
+  color: #d5a43c;
+  font-size: 15px;
+}
+
+.cultural-audio-flecha {
+  margin-left: auto;
+  color: #d5a43c;
+  font-size: 18px;
+}

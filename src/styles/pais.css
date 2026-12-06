@@ -1,0 +1,228 @@
+/* =========================================
+   ESTACIONES CULTURALES
+   ========================================= */
+
+.pais {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.pais-contenido {
+  flex: 1;
+  padding: 24px 0 40px;
+}
+
+/* NAVEGACIÓN */
+
+.pais-volver {
+  border: none;
+  background: transparent;
+  color: var(--selva);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 0;
+}
+
+.pais-volver:hover {
+  color: var(--terracota);
+}
+
+/* ENCABEZADO */
+
+.pais-encabezado {
+  text-align: center;
+  padding: 24px 0 30px;
+}
+
+.pais-etiqueta {
+  color: var(--terracota);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.pais-encabezado h1 {
+  font-size: clamp(40px, 7vw, 85px);
+  color: var(--selva);
+}
+
+.pais-encabezado h2 {
+  color: var(--terracota);
+  font-size: clamp(25px, 4vw, 42px);
+  font-style: italic;
+  margin-top: 8px;
+}
+
+.pais-ornamento {
+  color: var(--maiz);
+  letter-spacing: 8px;
+  margin: 16px 0;
+}
+
+.pais-frase {
+  font-family: var(--fuente-titulos);
+  font-style: italic;
+  font-size: 21px;
+  color: var(--tierra);
+}
+
+/* MENÚ CULTURAL */
+
+.pais-explorar {
+  max-width: 1050px;
+  margin: auto;
+}
+
+.pais-explorar > h2 {
+  text-align: center;
+  font-size: 28px;
+}
+
+.pais-explorar > p {
+  text-align: center;
+  color: var(--texto-suave);
+  font-size: 14px;
+  margin: 8px 0 24px;
+}
+
+.pais-cuadricula {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* TARJETAS */
+
+.tarjeta-contenido {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  width: 100%;
+  min-height: 105px;
+  padding: 18px;
+
+  background: var(--crema);
+  color: var(--tierra);
+
+  border: 1px solid transparent;
+  border-left: 5px solid var(--color-seccion);
+  border-radius: var(--radio-md);
+
+  box-shadow: var(--sombra-suave);
+  text-align: left;
+}
+
+.tarjeta-contenido:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-seccion);
+  box-shadow: var(--sombra-media);
+}
+
+.tarjeta-icono {
+  display: grid;
+  place-items: center;
+
+  width: 55px;
+  height: 55px;
+
+  background: var(--arena);
+  border-radius: 14px;
+  font-size: 29px;
+  flex-shrink: 0;
+}
+
+.tarjeta-textos {
+  flex: 1;
+  min-width: 0;
+}
+
+.tarjeta-textos h3 {
+  color: var(--selva);
+  font-size: 21px;
+  margin-bottom: 5px;
+}
+
+.tarjeta-textos p {
+  color: var(--texto-suave);
+  font-size: 13px;
+}
+
+.tarjeta-flecha {
+  color: var(--color-seccion);
+  font-size: 23px;
+}
+
+/* INTERIOR DE CADA SECCIÓN */
+
+.pais-seccion {
+  width: 100%;
+  max-width: 1500px;
+  box-sizing: border-box;
+  margin: 16px auto;
+  padding: 24px 30px;
+
+  background: var(--crema);
+  border-radius: var(--radio-lg);
+  box-shadow: var(--sombra-suave);
+
+  text-align: center;
+}
+
+.pais-seccion-icono {
+  display: block;
+  font-size: 38px;
+  margin: 8px 0;
+}
+
+.pais-seccion h1 {
+  font-size: clamp(28px, 4vw, 40px);
+  margin-bottom: 8px;
+}
+
+.pais-seccion > p {
+  color: var(--texto-suave);
+}
+
+.pais-provisional {
+  margin-top: 30px;
+  padding: 30px;
+  background: var(--arena);
+  border-radius: var(--radio-md);
+  color: var(--texto-suave);
+  font-style: italic;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+  .pais-cuadricula {
+    grid-template-columns: 1fr;
+  }
+
+  .pais-encabezado {
+    padding: 20px 0;
+  }
+
+  .pais-seccion {
+    padding: 24px 16px;
+  }
+
+  .tarjeta-contenido {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .tarjeta-textos h3 {
+    font-size: 19px;
+  }
+
+  .tarjeta-icono {
+    width: 45px;
+    height: 45px;
+    font-size: 24px;
+  }
+} 

@@ -1,0 +1,141 @@
+.plantilla-coreografica {
+  margin-top: 40px;
+  padding: 30px;
+  background: #f3e8d0;
+  border: 1px solid rgba(214, 161, 61, 0.35);
+  border-radius: 20px;
+}
+
+.plantilla-encabezado {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.plantilla-encabezado > span {
+  color: #b95335;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.plantilla-encabezado h3 {
+  color: #304c3c;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.plantilla-encabezado p {
+  color: #756753;
+  font-size: 14px;
+}
+
+.plantilla-cuadricula {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, 175px), 1fr)
+  );
+  gap: 16px;
+}
+
+.plantilla-ficha {
+  position: relative;
+  background: #faf7ed;
+  border: 1px solid rgba(214, 161, 61, 0.25);
+  border-radius: 16px;
+  padding: 18px 12px;
+  text-align: center;
+  transition: transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.plantilla-ficha:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(48, 76, 60, 0.1);
+}
+
+.plantilla-numero {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #d6a13d;
+  color: #304c3c;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.plantilla-ficha h4 {
+  color: #304c3c;
+  font-size: 17px;
+  margin: 14px 0 8px;
+}
+
+.plantilla-diagrama {
+  display: block;
+  width: 100%;
+  max-width: 230px;
+  margin: 0 auto;
+}
+
+.plantilla-ficha p {
+  color: #645847;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-top: 10px;
+}
+
+.plantilla-referencias {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.plantilla-referencias span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #304c3c;
+  font-size: 13px;
+}
+
+.plantilla-referencias i {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+
+.referencia-a {
+  background: #b95335;
+}
+
+.referencia-b {
+  background: #287c78;
+}
+
+.plantilla-aclaracion {
+  text-align: center;
+  color: #756753;
+  font-size: 12px;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .plantilla-coreografica {
+    padding: 18px;
+  }
+
+  .plantilla-encabezado h3 {
+    font-size: 24px;
+  }
+
+  .plantilla-referencias {
+    gap: 12px;
+  }
+}

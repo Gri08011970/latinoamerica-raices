@@ -1,0 +1,397 @@
+/* =========================================
+   PAISAJE SONORO LATINOAMERICANO
+   ========================================= */
+
+.audio-ambiental {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1000;
+
+  width: 320px;
+  max-width: calc(100vw - 32px);
+  box-sizing: border-box;
+  padding: 16px;
+
+  background: #304c3c;
+  color: #fcf8ee;
+
+  border: 1px solid rgba(214, 161, 61, 0.65);
+  border-radius: 18px;
+
+  box-shadow: 0 10px 35px rgba(48, 76, 60, 0.25);
+
+  animation: audio-aparecer 0.5s ease both;
+}
+
+.audio-superior {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Botón de reproducción */
+
+.audio-play {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #d6a13d;
+  color: #304c3c;
+
+  font-size: 19px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+
+.audio-play:hover {
+  transform: scale(1.08);
+  background: #e9bb5d;
+}
+
+.audio-play:focus-visible {
+  outline: 2px solid #fcf8ee;
+  outline-offset: 4px;
+}
+
+/* Información musical */
+
+.audio-informacion {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.audio-etiqueta {
+  color: #e8d3a3;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+}
+
+.audio-informacion strong {
+  color: #fcf8ee;
+  font-family: Georgia, serif;
+  font-size: 18px;
+}
+
+.audio-estado {
+  font-size: 11px;
+  color: #e8d3a3;
+}
+
+/* Ondas musicales */
+
+.audio-ondas {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 34px;
+}
+
+.audio-ondas span {
+  width: 3px;
+  height: 5px;
+  border-radius: 4px;
+  background: #d6a13d;
+}
+
+.audio-ondas.activas span {
+  animation: audio-onda 0.9s ease-in-out infinite alternate;
+}
+
+@keyframes audio-onda {
+  0% {
+    height: 5px;
+  }
+
+  50% {
+    height: 27px;
+  }
+
+  100% {
+    height: 12px;
+  }
+}
+
+/* Control de volumen */
+
+.audio-volumen {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-top: 14px;
+  padding-top: 12px;
+
+  border-top: 1px solid rgba(243, 230, 205, 0.18);
+}
+
+.audio-volumen input {
+  flex: 1;
+  min-width: 0;
+  accent-color: #d6a13d;
+  cursor: pointer;
+}
+
+.audio-porcentaje {
+  min-width: 34px;
+  font-size: 11px;
+  text-align: right;
+  color: #e8d3a3;
+}
+
+/* Entrada suave */
+
+@keyframes audio-aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Adaptación a celulares */
+
+@media (max-width: 600px) {
+  .audio-ambiental {
+    right: 12px;
+    bottom: 12px;
+    width: 290px;
+    padding: 12px;
+  }
+
+  .pais {
+    padding-bottom: 150px;
+  }
+
+  .audio-informacion strong {
+    font-size: 16px;
+  }
+}
+
+/* Accesibilidad */
+
+@media (prefers-reduced-motion: reduce) {
+  .audio-ambiental,
+  .audio-ondas.activas span {
+    animation: none;
+  }
+
+  .audio-play {
+    transition: none;
+  }
+
+  .audio-ondas.activas span {
+    height: 15px;
+  }
+}
+/* ==================================
+   SONIDOS DE LOS INSTRUMENTOS
+================================== */
+
+.sonido-instrumento {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 12px 10px;
+  margin-top: 16px;
+  border: none;
+  border-radius: 10px;
+  background: #2e493b;
+  color: #fff8eb;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.sonido-instrumento:hover {
+  background: #247b7b;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(46, 73, 59, 0.2);
+}
+
+.sonido-instrumento.reproduciendo {
+  background: #b44f32;
+}
+
+.sonido-icono {
+  color: #e0b44e;
+  font-size: 0.9rem;
+}
+
+.sonido-ondas {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 20px;
+  margin-left: auto;
+}
+
+.sonido-ondas i {
+  display: block;
+  width: 3px;
+  height: 5px;
+  background: #e0b44e;
+  border-radius: 3px;
+}
+
+.reproduciendo .sonido-ondas i {
+  animation: ondaInstrumento 0.8s ease-in-out infinite alternate;
+}
+
+.sonido-ondas i:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.sonido-ondas i:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.sonido-ondas i:nth-child(4) {
+  animation-delay: 0.45s;
+}
+
+.sonido-ondas i:nth-child(5) {
+  animation-delay: 0.6s;
+}
+
+@keyframes ondaInstrumento {
+  from {
+    height: 4px;
+  }
+
+  to {
+    height: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reproduciendo .sonido-ondas i {
+    animation: none;
+  }
+
+  .sonido-instrumento {
+    transition: none;
+  }
+}
+/* EXPERIENCIA MUSICAL */
+
+.musical-experiencia {
+  margin: 32px 0;
+  padding: 28px;
+  background: #f1e5cb;
+  border: 1px solid #d6a13d55;
+  border-radius: 20px;
+  text-align: left;
+}
+
+.musical-etiqueta {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #b95335;
+  font-weight: 700;
+}
+
+.musical-experiencia h3 {
+  margin: 12px 0;
+  color: #304c3c;
+  font-size: 28px;
+}
+
+.musical-experiencia p {
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.musical-reproductor {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 22px;
+  background: #304c3c;
+  color: #fff8e9;
+  border-radius: 16px;
+}
+
+.musical-play {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 50%;
+  background: #d6a13d;
+  color: #304c3c;
+  font-size: 23px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.musical-play:hover {
+  transform: scale(1.08);
+}
+
+.musical-informacion {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.musical-informacion strong {
+  font-size: 22px;
+}
+
+.musical-informacion span {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.musical-creditos {
+  display: block;
+  margin-top: 15px;
+  font-size: 12px;
+  color: #746859;
+}
+
+.musical-creditos a {
+  color: #304c3c;
+}
+
+@media (max-width: 600px) {
+  .musical-experiencia {
+    padding: 18px;
+  }
+
+  .musical-reproductor {
+    padding: 15px;
+    gap: 12px;
+  }
+
+  .musical-informacion strong {
+    font-size: 17px;
+  }
+}

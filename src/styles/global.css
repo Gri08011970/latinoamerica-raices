@@ -1,0 +1,133 @@
+/* =========================================
+   LATINOAMÉRICA
+   Al ritmo de nuestras raíces
+   Identidad visual y estilos globales
+   ========================================= */
+
+:root {
+  /* Paleta de colores */
+  --terracota: #B95335;
+  --maiz: #D6A13D;
+  --turquesa: #287C78;
+  --selva: #304C3C;
+  --arena: #F4E6CE;
+  --tierra: #392B24;
+
+  /* Colores complementarios */
+  --crema: #FFF9EF;
+  --blanco: #FFFFFF;
+  --texto-suave: #78675A;
+
+  /* Tipografías */
+  --fuente-titulos: Georgia, "Times New Roman", serif;
+  --fuente-textos: "Segoe UI", Arial, sans-serif;
+
+  /* Diseño */
+  --radio-sm: 8px;
+  --radio-md: 16px;
+  --radio-lg: 24px;
+
+  --sombra-suave: 0 4px 18px rgba(57, 43, 36, 0.08);
+  --sombra-media: 0 8px 28px rgba(57, 43, 36, 0.15);
+
+  --transicion: 250ms ease;
+}
+
+/* RESET GENERAL */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--arena);
+  color: var(--tierra);
+  font-family: var(--fuente-textos);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* TIPOGRAFÍAS */
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--fuente-titulos);
+  line-height: 1.2;
+}
+
+h1,
+h2 {
+  color: var(--selva);
+}
+
+p {
+  line-height: 1.7;
+}
+
+/* ELEMENTOS GENERALES */
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  transition: var(--transicion);
+}
+
+a {
+  color: var(--turquesa);
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--turquesa);
+  outline-offset: 4px;
+}
+
+::selection {
+  background: var(--maiz);
+  color: var(--tierra);
+}
+
+/* CONTENEDOR REUTILIZABLE */
+
+.contenedor {
+  width: min(1200px, 92%);
+  margin-inline: auto;
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

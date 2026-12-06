@@ -1,0 +1,219 @@
+/* =========================================
+   ATLAS MUSICAL — LATINOAMÉRICA
+   ========================================= */
+
+.viaje {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.viaje-contenido {
+  flex: 1;
+  padding: 24px 0;
+}
+
+.viaje-volver {
+  background: transparent;
+  border: 0;
+  color: var(--selva);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 0;
+}
+
+.viaje-volver:hover {
+  color: var(--terracota);
+}
+
+/* ENCABEZADO */
+
+.viaje-encabezado {
+  text-align: center;
+  margin: 10px 0 28px;
+}
+
+.viaje-etiqueta {
+  color: var(--terracota);
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.viaje-encabezado h1 {
+  font-size: clamp(30px, 4vw, 54px);
+  margin-bottom: 10px;
+}
+
+.viaje-encabezado > p:last-child {
+  color: var(--texto-suave);
+}
+
+/* DISTRIBUCIÓN PRINCIPAL */
+
+.viaje-distribucion {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+/* MAPA */
+
+.mapa-contenedor {
+  background: var(--crema);
+  border: 1px solid #D8C9AD;
+  border-radius: var(--radio-lg);
+  box-shadow: var(--sombra-suave);
+  padding: 12px;
+  overflow: hidden;
+}
+
+.mapa-latinoamerica {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 570px;
+}
+
+.mapa-pais {
+  cursor: pointer;
+  transition: filter 250ms ease;
+}
+
+.mapa-pais:hover,
+.mapa-pais.activo,
+.mapa-pais:focus-visible {
+  filter: brightness(1.25);
+  stroke: var(--tierra);
+  stroke-width: 1.8;
+  outline: none;
+}
+
+.mapa-ayuda {
+  text-align: center;
+  font-size: 12px;
+  color: var(--texto-suave);
+  padding: 10px;
+}
+
+/* TARJETAS DE DESTINOS */
+
+.viaje-destinos {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.destino {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  background: var(--crema);
+  color: var(--tierra);
+
+  border: 1px solid transparent;
+  border-left: 5px solid var(--color-pais);
+  border-radius: var(--radio-md);
+
+  padding: 14px 18px;
+  text-align: left;
+
+  box-shadow: var(--sombra-suave);
+}
+
+.destino:hover,
+.destino-activo {
+  border-color: var(--color-pais);
+  transform: translateX(5px);
+  box-shadow: var(--sombra-media);
+}
+
+.destino-numero {
+  background: var(--color-pais);
+  color: var(--blanco);
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+
+  font-weight: bold;
+}
+
+.destino-textos {
+  flex: 1;
+}
+
+.destino-textos h2 {
+  font-size: 25px;
+  margin-bottom: 2px;
+}
+
+.destino-textos strong {
+  color: var(--tierra);
+  font-size: 14px;
+}
+
+.destino-textos p {
+  color: var(--texto-suave);
+  font-size: 12px;
+}
+
+.destino-flecha {
+  color: var(--color-pais);
+  font-size: 24px;
+}
+
+/* PIE DE PÁGINA */
+
+.viaje-pie {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.viaje-pie p {
+  font-family: var(--fuente-titulos);
+  color: var(--selva);
+  font-size: 20px;
+  font-style: italic;
+}
+
+.viaje-pie small {
+  color: var(--texto-suave);
+  font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+  .viaje-distribucion {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .mapa-latinoamerica {
+    max-height: 450px;
+  }
+
+  .destino:hover,
+  .destino-activo {
+    transform: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .destino {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .destino-textos h2 {
+    font-size: 22px;
+  }
+}
