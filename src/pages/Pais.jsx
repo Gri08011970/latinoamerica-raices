@@ -14,6 +14,8 @@ import { useAudio } from "../context/AudioContext";
 
 import FuentesCulturales from "../components/FuentesCulturales";
 
+import EspecialChamame from "../components/EspecialChamame";
+
 const secciones = [
   {
     id: "territorio",
@@ -77,7 +79,7 @@ const seccionChamame = {
   id: "especial",
   icono: "🪗",
   titulo: "Especial chamamé",
-  descripcion: "Dos obras, sus historias y una creación propia.",
+ descripcion: "Dos obras, sus historias y una creación propia.",
   color: "#B95335",
 };
 
@@ -95,10 +97,10 @@ function Pais({ pais, onVolver }) {
   }
 
   function cerrarSeccion() {
-  detenerInstrumento();
-  setSeccionActiva(null);
-  window.scrollTo(0, 0);
-}
+    detenerInstrumento();
+    setSeccionActiva(null);
+    window.scrollTo(0, 0);
+  }
 
   return (
     <main className="pais">
@@ -122,10 +124,14 @@ function Pais({ pais, onVolver }) {
 
               <p>{seccionActiva.descripcion}</p>
 
-              <ContenidoCultural
-                key={`${pais.id}-${seccionActiva.id}`}
-                contenido={investigaciones[pais.id]?.[seccionActiva.id]}
-              />
+              {pais.id === "argentina" && seccionActiva.id === "especial" ? (
+                <EspecialChamame />
+              ) : (
+                <ContenidoCultural
+                  key={`${pais.id}-${seccionActiva.id}`}
+                  contenido={investigaciones[pais.id]?.[seccionActiva.id]}
+                />
+              )}
             </section>
           </>
         ) : (
@@ -146,6 +152,27 @@ function Pais({ pais, onVolver }) {
               <div className="pais-ornamento">◆ ◆ ◆</div>
 
               <p className="pais-frase">{pais.frase}</p>
+
+              {pais.id === "argentina" && (
+                <div className="argentina-bienvenida">
+                  <div className="argentina-bienvenida-ornamento">
+                    ─────── ✦ ───────
+                  </div>
+
+                  <span className="argentina-bienvenida-etiqueta">
+                    EL REGRESO A CASA
+                  </span>
+
+                  <blockquote>
+                    Hay músicas que nos invitan a viajar y otras que, desde el
+                    primer acorde, nos hacen sentir que hemos vuelto a casa.
+                  </blockquote>
+
+                  <div className="argentina-bienvenida-ornamento">
+                    ─────── ✦ ───────
+                  </div>
+                </div>
+              )}
             </header>
 
             <section className="pais-explorar">
@@ -166,19 +193,14 @@ function Pais({ pais, onVolver }) {
                 ))}
               </div>
             </section>
-             <FuentesCulturales
-              fuentes={investigaciones[pais.id]?.fuentes}
-            />
+            <FuentesCulturales fuentes={investigaciones[pais.id]?.fuentes} />
           </>
         )}
       </div>
 
-          
-
       <GuardaArtesanal />
 
       <ReproductorAmbiental pais={pais} />
-
     </main>
   );
 }

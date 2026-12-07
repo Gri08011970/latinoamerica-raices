@@ -226,3 +226,85 @@
     font-size: 24px;
   }
 } 
+/* =========================================
+   ARGENTINA — EL REGRESO A CASA
+========================================= */
+
+.argentina-bienvenida {
+  max-width: 850px;
+  margin: 30px auto 12px;
+  padding: 28px 36px;
+
+  background: linear-gradient(
+    135deg,
+    #faf5e9,
+    #f1e6ce
+  );
+
+  border: 1px solid #d5c39b;
+  border-radius: 18px;
+
+  text-align: center;
+
+  box-shadow: 0 8px 24px rgba(48, 76, 60, 0.07);
+
+  animation: argentina-aparecer 1.2s ease both;
+}
+
+.argentina-bienvenida-etiqueta {
+  display: block;
+  margin: 12px 0;
+
+  color: #8c713e;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.argentina-bienvenida blockquote {
+  margin: 16px auto;
+  max-width: 720px;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.25rem, 2.5vw, 1.8rem);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.65;
+
+  color: #304c3c;
+}
+
+.argentina-bienvenida-ornamento {
+  color: #b69a59;
+  font-size: 0.9rem;
+  letter-spacing: 3px;
+}
+
+@keyframes argentina-aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .argentina-bienvenida {
+    margin: 22px auto;
+    padding: 22px 18px;
+  }
+
+  .argentina-bienvenida-etiqueta {
+    letter-spacing: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .argentina-bienvenida {
+    animation: none;
+  }
+}

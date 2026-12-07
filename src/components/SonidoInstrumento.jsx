@@ -4,6 +4,7 @@ import "../styles/audio.css";
 export default function SonidoInstrumento({
   ruta,
   nombre,
+  textoBoton = "Escuchar instrumento",
 }) {
   const {
     instrumentoActivo,
@@ -35,7 +36,7 @@ export default function SonidoInstrumento({
       <span>
         {reproduciendo
           ? "Detener sonido"
-          : "Escuchar instrumento"}
+          : textoBoton}
       </span>
 
       <span className="sonido-ondas" aria-hidden="true">

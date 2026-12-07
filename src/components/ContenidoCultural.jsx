@@ -140,6 +140,7 @@ function ContenidoCultural({ contenido }) {
                   <SonidoInstrumento
                     ruta={`${import.meta.env.BASE_URL}${elemento.audio.replace(/^\/+/, "")}`}
                     nombre={elemento.nombre}
+                    textoBoton={elemento.textoBoton}
                   />
                 ) : elemento.audioExterno ? (
                   <a
@@ -154,6 +155,17 @@ function ContenidoCultural({ contenido }) {
                     <span className="cultural-audio-flecha">↗</span>
                   </a>
                 ) : null}
+                {elemento.url && (
+                  <a
+                    className="enlace-modalidad"
+                    href={elemento.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() =>  pausarParaExterno()} 
+                  >
+                    ▶ Escuchar esta modalidad
+                  </a>
+                )}
 
                 {elemento.credito && (
                   <small className="cultural-credito">

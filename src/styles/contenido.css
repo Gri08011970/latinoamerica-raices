@@ -805,3 +805,38 @@
   color: #d5a43c;
   font-size: 18px;
 }
+/* Enlaces a modalidades musicales */
+
+.enlace-modalidad {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  margin-top: 16px;
+  padding: 12px 16px;
+
+  background: #304c3c;
+  color: #faf5e9;
+  border: 1px solid #b69a59;
+  border-radius: 10px;
+
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+
+  transition: background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.enlace-modalidad:hover {
+  background: #42634e;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.enlace-modalidad:focus-visible {
+  outline: 3px solid #d6a13d;
+  outline-offset: 3px;
+}
