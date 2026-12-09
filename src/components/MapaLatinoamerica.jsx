@@ -96,7 +96,7 @@ function MapaLatinoamerica({
       </svg>
 
       <p className="mapa-ayuda">
-        Seleccioná un país para descubrir su cultura.
+        Seleccioná un país.
       </p>
     </div>
   );

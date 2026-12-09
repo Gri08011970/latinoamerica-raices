@@ -1,0 +1,271 @@
+/* BIBLIOGRAFÍA Y CRÉDITOS */
+
+.bibliografia-pagina {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+  color: #514b40;
+}
+
+.bibliografia-volver {
+  background: transparent;
+  color: #304c3c;
+  border: 1px solid #b58b45;
+  border-radius: 30px;
+  padding: 10px 22px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.bibliografia-volver:hover {
+  background: #304c3c;
+  color: #fff8e9;
+}
+
+.bibliografia-portada {
+  text-align: center;
+  padding: 40px 20px 25px;
+}
+
+.bibliografia-etiqueta {
+  display: block;
+  color: #98743c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.bibliografia-libro {
+  font-size: 48px;
+  margin: 24px 0 12px;
+}
+
+.bibliografia-portada h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 5vw, 52px);
+  color: #304c3c;
+  margin: 12px 0;
+}
+
+.bibliografia-portada p {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-style: italic;
+  color: #98743c;
+}
+
+.bibliografia-ornamento {
+  color: #b58b45;
+  margin: 26px 0 8px;
+}
+
+.bibliografia-introduccion {
+  max-width: 800px;
+  margin: 0 auto 40px;
+  text-align: center;
+  line-height: 1.9;
+}
+
+.bibliografia-seccion {
+  margin: 40px 0;
+}
+
+.bibliografia-seccion h2,
+.bibliografia-creditos h2 {
+  font-family: Georgia, serif;
+  color: #304c3c;
+  font-size: 30px;
+  margin: 12px 0 24px;
+}
+
+.bibliografia-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+
+.bibliografia-especial {
+  display: grid;
+  gap: 16px;
+}
+
+.bibliografia-grupo {
+  background: #faf7ee;
+  border: 1px solid #d8c7a3;
+  border-top: 3px solid #b58b45;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.bibliografia-grupo summary {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 24px;
+  cursor: pointer;
+  list-style: none;
+  transition: background 0.2s;
+}
+
+.bibliografia-grupo summary::-webkit-details-marker {
+  display: none;
+}
+
+.bibliografia-grupo summary:hover {
+  background: #eee5d2;
+}
+
+.bibliografia-icono {
+  font-size: 32px;
+}
+
+.bibliografia-grupo-titulo {
+  flex: 1;
+}
+
+.bibliografia-grupo-titulo h3 {
+  font-family: Georgia, serif;
+  color: #304c3c;
+  font-size: 23px;
+  margin: 0 0 6px;
+}
+
+.bibliografia-grupo-titulo p {
+  font-size: 14px;
+  margin: 0 0 8px;
+  color: #786b56;
+}
+
+.bibliografia-grupo-titulo small {
+  color: #98743c;
+  font-size: 12px;
+}
+
+.bibliografia-flecha {
+  color: #98743c;
+  font-size: 24px;
+  transition: transform 0.2s;
+}
+
+.bibliografia-grupo[open] .bibliografia-flecha {
+  transform: rotate(180deg);
+}
+
+.bibliografia-listado {
+  padding: 0 24px 20px;
+}
+
+.bibliografia-fuente {
+  display: flex;
+  gap: 15px;
+  padding: 20px 0;
+  border-top: 1px solid #ded3bd;
+}
+
+.bibliografia-numero {
+  font-family: Georgia, serif;
+  color: #b58b45;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.bibliografia-fuente > div {
+  min-width: 0;
+}
+
+.bibliografia-fuente h4 {
+  color: #304c3c;
+  margin: 0 0 8px;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
+.bibliografia-fuente p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0 0 12px;
+}
+
+.bibliografia-fuente a {
+  display: inline-block;
+  color: #304c3c;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid #b58b45;
+  padding-bottom: 3px;
+}
+
+.bibliografia-fuente a:hover {
+  color: #b95335;
+}
+
+.bibliografia-creditos {
+  background: #eae0ca;
+  border-left: 4px solid #b58b45;
+  border-radius: 14px;
+  padding: 30px;
+  margin: 50px 0;
+}
+
+.bibliografia-creditos p {
+  line-height: 1.8;
+}
+
+.bibliografia-cierre {
+  text-align: center;
+  padding: 25px 15px;
+}
+
+.bibliografia-cierre > span {
+  color: #b58b45;
+}
+
+.bibliografia-cierre p {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 19px;
+  color: #98743c;
+  margin: 20px 0 30px;
+}
+
+.bibliografia-cierre h3 {
+  font-family: Georgia, serif;
+  color: #304c3c;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.bibliografia-cierre small {
+  color: #786b56;
+}
+
+@media (max-width: 700px) {
+  .bibliografia-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bibliografia-pagina {
+    padding: 20px 16px 40px;
+  }
+
+  .bibliografia-grupo summary {
+    padding: 18px;
+  }
+
+  .bibliografia-creditos {
+    padding: 22px;
+  }
+}
+/* Banderas de los países */
+
+.bibliografia-bandera {
+  width: 44px;
+  height: 33px;
+  object-fit: contain;
+  display: block;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(48, 76, 60, 0.15);
+}

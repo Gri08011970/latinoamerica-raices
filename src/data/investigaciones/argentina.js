@@ -77,6 +77,16 @@ const argentina = {
       "El 16 de diciembre de 2020, la UNESCO incorporó el chamamé a la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad. Este reconocimiento destaca su importancia como expresión musical, social, espiritual y comunitaria.",
 
       "El chamamé representa una manera de sentir y comprender el mundo. Su historia continúa escribiéndose cada vez que alguien toca un acordeón, comparte una canción o encuentra en el abrazo de la danza una forma de expresar sus emociones.",
+
+      "En sus orígenes, el chamamé se desarrolló como una danza rural de pareja en la provincia de Corrientes. Su formación estuvo vinculada al intercambio entre las tradiciones culturales guaraníes y europeas. Hacia finales del siglo XIX, la incorporación del acordeón contribuyó a definir la identidad musical del género.",
+
+      "En los espacios rurales, las reuniones familiares, las fiestas patronales y los encuentros populares favorecieron la transmisión de la música y la danza. Las bailantas y las reuniones bajo las enramadas se convirtieron en espacios de encuentro, celebración y fortalecimiento de los vínculos comunitarios.",
+
+      "Una de las características más representativas de esta danza es el abrazo cercano entre los bailarines. A diferencia de otras danzas tradicionales, el chamamé no posee una coreografía fija. Cada pareja interpreta libremente la música mediante pasos, giros, desplazamientos y zapateos, adaptando sus movimientos al ritmo y a las emociones que transmite la melodía.",
+
+      "Durante el siglo XX, las migraciones internas contribuyeron a extender esta expresión cultural hacia otras provincias argentinas. La danza trascendió los espacios rurales y se incorporó a peñas, festivales y encuentros urbanos, conservando su carácter popular y comunitario.",
+
+      "El chamamé reúne música, canto, danza, espiritualidad y expresión corporal. Su importancia no reside únicamente en sus características artísticas, sino también en su capacidad para transmitir sentimientos, fortalecer la identidad regional y mantener vivas las tradiciones del pueblo litoraleño.",
     ],
 
     datos: [
@@ -204,7 +214,7 @@ const argentina = {
       },
     ],
   },
-    instrumentos: {
+  instrumentos: {
     titulo: "Los sonidos de nuestra tierra",
 
     parrafos: [
@@ -267,6 +277,8 @@ const argentina = {
       "El abrazo no cumple solamente una función coreográfica: representa el encuentro, la confianza y la expresión compartida de los sentimientos.",
 
       "Durante las celebraciones populares, el sapucay puede acompañar la danza como una manifestación espontánea de alegría, emoción y pertenencia cultural.",
+
+      "La secuencia coreográfica presentada en este trabajo constituye una propuesta didáctica para reconocer los movimientos característicos del chamamé. En su práctica tradicional, cada pareja puede combinar libremente los pasos, giros y desplazamientos, siguiendo la música y manteniendo la conexión a través del abrazo.",
     ],
 
     imagenDestacada: {
@@ -310,10 +322,7 @@ const argentina = {
             { x: 145, y: 85, rotacion: -90 },
           ],
 
-          trayectorias: [
-            "M65 85 L85 85",
-            "M135 85 L115 85",
-          ],
+          trayectorias: ["M65 85 L85 85", "M135 85 L115 85"],
 
           panuelos: [],
         },
@@ -346,10 +355,7 @@ const argentina = {
             { x: 120, y: 95, rotacion: -90 },
           ],
 
-          trayectorias: [
-            "M80 70 Q65 45 80 25",
-            "M120 70 Q105 45 120 25",
-          ],
+          trayectorias: ["M80 70 Q65 45 80 25", "M120 70 Q105 45 120 25"],
 
           panuelos: [],
         },
@@ -389,7 +395,7 @@ const argentina = {
       ],
 
       aclaracion:
-        "Esta plantilla representa una propuesta didáctica para comprender los movimientos del chamamé. No constituye una coreografía obligatoria, ya que la improvisación y la comunicación entre los bailarines forman parte de su identidad.",
+        "",
     },
   },
 
@@ -445,7 +451,7 @@ const argentina = {
       "El vestuario tradicional del chamamé no es un uniforme obligatorio, sino una expresión de la diversidad cultural y de las costumbres del Litoral argentino.",
   },
 
-    vigencia: {
+  vigencia: {
     titulo: "Donde el chamamé nunca deja de sonar",
 
     parrafos: [
@@ -518,7 +524,7 @@ const argentina = {
       "El chamamé no es únicamente una expresión artística del pasado. Es un patrimonio vivo que continúa construyendo identidad, memoria, pertenencia y vínculos entre generaciones.",
   },
 
-    galeria: {
+  galeria: {
     titulo: "El Litoral en imágenes y sonidos",
 
     parrafos: [
@@ -564,6 +570,34 @@ const argentina = {
       },
     ],
   },
-  };
+
+    fuentes: [
+    {
+      nombre: "UNESCO — El chamamé",
+      descripcion:
+        "Patrimonio Cultural Inmaterial de la Humanidad. Música, danza, instrumentos, espiritualidad e identidad cultural.",
+      url: "https://ich.unesco.org/es/RL/el-chamame-01600",
+    },
+    {
+      nombre: "Argentina.gob.ar — Chamamé",
+      descripcion:
+        "Relevamiento del patrimonio cultural inmaterial. Características de la danza, instrumentos y prácticas tradicionales.",
+      url: "https://www.argentina.gob.ar/cultura/manifestaciones-del-patrimonio-cultural-inmaterial/corrientes/chamame",
+    },
+    {
+      nombre: "Argentina.gob.ar — Chamamé, una manera de ser y de estar",
+      descripcion:
+        "Historia, raíces culturales, expansión territorial y referentes musicales.",
+      url: "https://www.argentina.gob.ar/noticias/chamame-una-manera-de-ser-y-de-estar",
+    },
+   
+    {
+      nombre: "UNESCO — El Chamamé. Documental",
+      descripcion:
+        "Registro audiovisual producido por el Instituto de Cultura de Corrientes en 2019.",
+      url: "https://www.unesco.org/archives/multimedia/document-4781",
+    },
+  ],
+};
 
 export default argentina;

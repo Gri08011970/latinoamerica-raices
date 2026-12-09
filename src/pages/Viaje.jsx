@@ -23,15 +23,11 @@ function Viaje({ onVolver, onSeleccionar }) {
 
         <header className="viaje-encabezado">
           <p className="viaje-etiqueta">
-            NUESTRO ATLAS MUSICAL
+             RITMOS LATINOAMERICANOS (ATLAS INTERACTIVO)
           </p>
 
-          <h1>Elegí tu próximo destino</h1>
+          <h1>Elegí un país</h1>
 
-          <p>
-            Cada territorio tiene una historia.
-            Cada pueblo, su propio ritmo.
-          </p>
         </header>
 
         <section className="viaje-distribucion">
@@ -88,10 +84,7 @@ function Viaje({ onVolver, onSeleccionar }) {
         </section>
 
         <footer className="viaje-pie">
-          <p>
-            Seis destinos. Infinitas historias.
-          </p>
-
+         
           <small>
             Cartografía: Natural Earth
           </small>

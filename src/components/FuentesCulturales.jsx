@@ -12,8 +12,7 @@ function FuentesCulturales({ fuentes }) {
           <strong>Fuentes y créditos</strong>
 
           <small>
-            Conocé los recursos que hicieron posible
-            este recorrido.
+            Recursos utilizados para la investigación y la realización de esta sección del Trabajo Práctico.
           </small>
         </div>
       </summary>

@@ -1,0 +1,432 @@
+/* ======================================
+   GUÍA DE VIAJE Y DOCUMENTACIÓN
+====================================== */
+
+.guia-pagina {
+  min-height: 100vh;
+  background: #f3e9d4;
+  color: #514b40;
+}
+
+.guia-contenedor {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+  padding: 30px 40px 50px;
+  box-sizing: border-box;
+  background: #fffdf7;
+}
+
+.guia-volver {
+  padding: 10px 18px;
+  border: 1px solid #b58b45;
+  border-radius: 8px;
+  background: transparent;
+  color: #304c3c;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.guia-volver:hover {
+  background: #ede4d2;
+}
+
+.guia-encabezado {
+  text-align: center;
+  padding: 40px 0 25px;
+}
+
+.guia-etiqueta {
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #98743c;
+}
+
+.guia-icono-principal {
+  font-size: 3.5rem;
+  margin: 25px 0 15px;
+}
+
+.guia-encabezado h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  color: #304c3c;
+  margin: 15px 0;
+}
+
+.guia-subtitulo {
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: #98743c;
+  font-size: 1.2rem;
+}
+
+.guia-ornamento {
+  color: #b58b45;
+  letter-spacing: 4px;
+  margin: 25px 0;
+}
+
+/* BIENVENIDA */
+
+.guia-bienvenida {
+  background: #f3ebda;
+  border-left: 4px solid #b58b45;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 35px;
+}
+
+.guia-bienvenida h2 {
+  font-family: Georgia, serif;
+  color: #304c3c;
+  margin-top: 0;
+}
+
+.guia-bienvenida p {
+  font-size: 1rem;
+  line-height: 1.9;
+  margin: 12px 0;
+}
+
+.guia-titulo-seccion {
+  font-family: Georgia, serif;
+  color: #304c3c;
+  text-align: center;
+  font-size: 1.8rem;
+  margin: 35px 0 25px;
+}
+
+/* ESTACIONES DE LA GUÍA */
+
+.guia-estaciones {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.guia-estacion {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 24px;
+  border: 1px solid #d6c4a0;
+  border-radius: 14px;
+  background: #faf5e9;
+  transition: transform 0.25s ease;
+}
+
+.guia-estacion:hover {
+  transform: translateY(-3px);
+}
+
+.guia-estacion-icono {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 58px;
+  height: 58px;
+  border-radius: 12px;
+  background: #e9dec7;
+  font-size: 1.8rem;
+}
+
+.guia-estacion-numero {
+  color: #98743c;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.guia-estacion h3 {
+  font-family: Georgia, serif;
+  color: #304c3c;
+  font-size: 1.25rem;
+  margin: 10px 0;
+}
+
+.guia-estacion p {
+  font-size: 0.9rem;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* CONSEJOS */
+
+.guia-consejos {
+  margin: 35px 0;
+  padding: 25px 30px;
+  background: #ede4d2;
+  border: 1px solid #d6c4a0;
+  border-radius: 14px;
+}
+
+.guia-consejos h2 {
+  font-family: Georgia, serif;
+  color: #304c3c;
+  margin-top: 0;
+}
+
+.guia-consejos p {
+  line-height: 1.8;
+  margin: 12px 0;
+}
+
+/* CIERRE */
+
+.guia-cierre {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 15px;
+  margin-top: 40px;
+  padding: 35px;
+  border: 1px solid #b58b45;
+  border-radius: 18px;
+  background: #304c3c;
+  color: #fff5df;
+}
+
+.guia-cierre h2 {
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  color: #fff5df;
+  margin: 0;
+}
+
+.guia-cierre p {
+  line-height: 1.8;
+  max-width: 650px;
+  margin: 0;
+}
+
+.guia-firma {
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: #e4c48b;
+  font-size: 1.4rem;
+}
+
+.guia-comenzar {
+  padding: 14px 28px;
+  border: 1px solid #e4c48b;
+  border-radius: 9px;
+  background: #e4c48b;
+  color: #304c3c;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.guia-comenzar:hover {
+  background: #f3dbab;
+}
+
+/* CORRESPONDENCIA CON LA CONSIGNA */
+
+.consigna-grupo {
+  margin: 35px 0;
+}
+
+.consigna-grupo-titulo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #b58b45;
+  margin-bottom: 22px;
+}
+
+.consigna-grupo-titulo span {
+  font-size: 2rem;
+}
+
+.consigna-grupo-titulo h2 {
+  font-family: Georgia, serif;
+  color: #304c3c;
+  font-size: 1.65rem;
+  margin: 0;
+}
+
+.consigna-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.consigna-tarjeta {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 22px;
+  background: #faf5e9;
+  border: 1px solid #d6c4a0;
+  border-radius: 12px;
+}
+
+.consigna-numero {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #304c3c;
+  color: #e4c48b;
+  font-family: Georgia, serif;
+  font-weight: 700;
+}
+
+.consigna-contenido {
+  flex: 1;
+  min-width: 0;
+}
+
+.consigna-contenido h3 {
+  font-family: Georgia, serif;
+  color: #304c3c;
+  font-size: 1.2rem;
+  margin: 5px 0 15px;
+}
+
+.consigna-ubicacion {
+  padding: 12px;
+  background: #ede4d2;
+  border-left: 3px solid #b58b45;
+  border-radius: 6px;
+}
+
+.consigna-ubicacion span {
+  color: #98743c;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.consigna-ubicacion p {
+  color: #304c3c;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.6;
+  margin: 7px 0 0;
+}
+
+.consigna-descripcion {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin: 15px 0 0;
+}
+
+/* NUEVOS ACCESOS DE LA PORTADA */
+
+.inicio-accesos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  width: min(680px, 100%);
+  margin: 28px auto;
+}
+
+.inicio-accesos-titulo {
+  grid-column: 1 / -1;
+  color: #98743c;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.inicio-acceso {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  padding: 16px;
+  border: 1px solid #d6c4a0;
+  border-radius: 12px;
+  background: #faf5e9;
+  color: #304c3c;
+  cursor: pointer;
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+
+.inicio-acceso:hover {
+  background: #ede4d2;
+  transform: translateY(-3px);
+}
+
+.inicio-acceso-icono {
+  font-size: 1.8rem;
+  flex-shrink: 0;
+}
+
+.inicio-acceso-texto {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.inicio-acceso-texto strong {
+  font-family: Georgia, serif;
+  font-size: 1rem;
+}
+
+.inicio-acceso-texto small {
+  color: #766c5b;
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+  .guia-contenedor {
+    padding: 20px 16px 35px;
+  }
+
+  .guia-estaciones,
+  .consigna-grid,
+  .inicio-accesos {
+    grid-template-columns: 1fr;
+  }
+
+  .guia-bienvenida,
+  .guia-consejos,
+  .guia-cierre {
+    padding: 22px;
+  }
+
+  .guia-estacion,
+  .consigna-tarjeta {
+    padding: 18px;
+  }
+
+  .consigna-grupo-titulo h2 {
+    font-size: 1.3rem;
+  }
+}
+/* BOTÓN DE PARTIDA */
+
+.inicio-partida {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 8px auto 30px;
+}
+
+.inicio-partida .inicio-boton {
+  margin: 0;
+}
+
+.inicio-accesos {
+  margin: 24px auto 16px;
+}
+.inicio-acceso-bibliografia {
+  grid-column: 1 / -1;
+  width: 100%;
+}

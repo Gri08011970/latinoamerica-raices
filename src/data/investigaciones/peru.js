@@ -29,6 +29,14 @@ const peru = {
 
       "La marinera norteña desarrolló una identidad propia, caracterizada por el cortejo amoroso, el uso del pañuelo blanco, los desplazamientos ágiles, los giros y el zapateado.",
 
+      "En la costa norte del Perú, especialmente en La Libertad, Lambayeque y Piura, la marinera fue adquiriendo características propias a partir de las costumbres locales. Las reuniones familiares, las fiestas populares y los encuentros comunitarios favorecieron la transmisión de esta expresión musical y coreográfica entre generaciones.",
+
+      "El baile se desarrolló como una representación del cortejo amoroso, en la que los bailarines establecen un diálogo mediante las miradas, los gestos, los desplazamientos y el movimiento de los pañuelos. La pareja danza sin necesidad de mantener contacto físico permanente, combinando momentos de acercamiento y alejamiento.",
+
+      "El acompañamiento de las bandas de músicos se convirtió en una de las características más representativas de la marinera norteña. La energía de los instrumentos de viento y percusión acompaña los giros, los desplazamientos y el zapateado, fortaleciendo la relación entre la música y la expresión corporal.",
+
+      "Durante el siglo XX, la organización de concursos y festivales contribuyó a la difusión de esta variante regional. Desde 1960, el Concurso Nacional de Marinera de Trujillo se convirtió en un importante espacio de encuentro, transmisión y valoración de esta tradición cultural.",
+
       "En 1986, las formas coreográficas y musicales de la marinera fueron declaradas Patrimonio Cultural de la Nación peruana, reconociendo su importancia como expresión de identidad cultural.",
     ],
 
@@ -42,7 +50,7 @@ const peru = {
     },
   },
 
-    musica: {
+  musica: {
     titulo: "El ritmo que hace volar los pañuelos",
 
     parrafos: [
@@ -61,7 +69,7 @@ const peru = {
       "Los cambios de intensidad y los acentos de la música permiten que los bailarines expresen elegancia, alegría, picardía y espontaneidad durante el cortejo.",
     ],
   },
-    instrumentos: {
+  instrumentos: {
     titulo: "Los sonidos de la marinera norteña",
 
     parrafos: [
@@ -140,7 +148,7 @@ const peru = {
     ],
   },
 
-    danza: {
+  danza: {
     titulo: "El lenguaje de los pañuelos",
 
     parrafos: [
@@ -158,7 +166,7 @@ const peru = {
     ],
 
     imagenDestacada: {
-      imagen: "/imagenes/peru/danza-pañuelos.jpg",
+      imagen: "/imagenes/peru/danza-panuelos.jpg",
       alt: "Pareja bailando marinera norteña con pañuelos blancos",
       descripcion:
         "Los pañuelos, las miradas y los movimientos de la falda construyen un diálogo corporal entre los bailarines.",
@@ -177,10 +185,7 @@ const peru = {
             { x: 45, y: 85, rotacion: 90 },
             { x: 155, y: 85, rotacion: -90 },
           ],
-          trayectorias: [
-            "M65 85 L85 85",
-            "M135 85 L115 85",
-          ],
+          trayectorias: ["M65 85 L85 85", "M135 85 L115 85"],
           panuelos: [
             { x: 45, y: 45 },
             { x: 155, y: 45 },
@@ -194,10 +199,7 @@ const peru = {
             { x: 55, y: 100, rotacion: 0 },
             { x: 145, y: 60, rotacion: 180 },
           ],
-          trayectorias: [
-            "M55 75 Q55 40 100 35",
-            "M145 85 Q145 120 100 125",
-          ],
+          trayectorias: ["M55 75 Q55 40 100 35", "M145 85 Q145 120 100 125"],
           panuelos: [
             { x: 30, y: 95 },
             { x: 170, y: 55 },
@@ -211,10 +213,7 @@ const peru = {
             { x: 50, y: 80, rotacion: 90 },
             { x: 150, y: 80, rotacion: -90 },
           ],
-          trayectorias: [
-            "M70 60 Q100 25 130 60",
-            "M130 100 Q100 135 70 100",
-          ],
+          trayectorias: ["M70 60 Q100 25 130 60", "M130 100 Q100 135 70 100"],
           panuelos: [
             { x: 50, y: 40 },
             { x: 150, y: 40 },
@@ -245,10 +244,7 @@ const peru = {
             { x: 80, y: 85, rotacion: 90 },
             { x: 120, y: 85, rotacion: -90 },
           ],
-          trayectorias: [
-            "M30 85 L55 85",
-            "M170 85 L145 85",
-          ],
+          trayectorias: ["M30 85 L55 85", "M170 85 L145 85"],
           panuelos: [
             { x: 65, y: 40 },
             { x: 135, y: 40 },
@@ -261,7 +257,7 @@ const peru = {
     },
   },
 
-    vestuario: {
+  vestuario: {
     titulo: "Entre bordados, pañuelos y elegancia",
 
     parrafos: [
@@ -302,7 +298,7 @@ const peru = {
     ],
   },
 
-    vigencia: {
+  vigencia: {
     titulo: "Una tradición que sigue haciendo bailar al Perú",
 
     parrafos: [
@@ -339,13 +335,13 @@ const peru = {
     ],
   },
 
-    galeria: {
+  galeria: {
     titulo: "Perú en movimiento",
 
     parrafos: [
-      "La marinera norteña nos invita a descubrir la riqueza cultural del Perú a través de sus melodías, sus movimientos y el lenguaje de los pañuelos.",
+      "La marinera norteña invita a descubrir la riqueza cultural del Perú a través de sus melodías, sus movimientos y el lenguaje de los pañuelos.",
 
-      "Este recorrido audiovisual permite apreciar la danza, reconocer la sonoridad de sus instrumentos y conocer a quienes mantienen viva esta tradición de generación en generación.",
+      "En este recorrido audiovisual podemos apreciar la danza, reconocer la sonoridad de sus instrumentos y conocer a quienes mantienen viva esta tradición de generación en generación.",
     ],
 
     enlaces: [
@@ -388,13 +384,13 @@ const peru = {
         url: "https://www.perudefiestafilm.com/es/festividades/marinera-es",
       },
     ],
-  
   },
 
-    fuentes: [
+  fuentes: [
     {
       nombre: "Wikimedia Commons — La Concheperla",
-      descripcion: "Música ambiental. Grabación histórica de 1928. José Alvarado «Alvaradito». Indicada como dominio público en Wikimedia Commons. Convertida a MP3.",
+      descripcion:
+        "Música ambiental. Grabación histórica de 1928. José Alvarado «Alvaradito». Indicada como dominio público en Wikimedia Commons. Convertida a MP3.",
       url: "https://commons.wikimedia.org/wiki/File:LA_CONCHEPERLA_-_MARINERA_O_TONDERO.ogg",
     },
     {
@@ -414,8 +410,25 @@ const peru = {
     },
     {
       nombre: "nicotep — Oaxaca, av. Independencia, trompettiste grosse caisse",
-      descripcion: "Ejemplo sonoro de trompeta acompañada por percusión. Freesound. CC BY-NC 4.0. Convertido a MP3. Uso no comercial.",
+      descripcion:
+        "Ejemplo sonoro de trompeta acompañada por percusión. Freesound. CC BY-NC 4.0. Convertido a MP3. Uso no comercial.",
       url: "https://freesound.org/people/nicotep/sounds/768393/",
+    },
+
+    {
+      nombre:
+        "Ministerio de Cultura del Perú — La marinera, expresión viva del patrimonio cultural",
+      descripcion:
+        "Historia, origen de su denominación, identidad nacional y reconocimiento patrimonial.",
+      url: "https://www.gob.pe/institucion/ddclalibertad/noticias/1260149-la-marinera-expresion-viva-del-patrimonio-cultural-y-simbolo-de-identidad-nacional",
+    },
+    
+    {
+      nombre:
+        "Ministerio de Comercio Exterior y Turismo — Marinera norteña de Trujillo",
+      descripcion:
+        "Identidad regional, tradición coreográfica y Concurso Nacional de Marinera desde 1960.",
+      url: "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2547",
     },
   ],
 };

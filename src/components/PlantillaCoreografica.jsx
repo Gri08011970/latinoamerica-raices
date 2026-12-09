@@ -204,7 +204,7 @@ function PlantillaCoreografica({ plantilla }) {
 
       <p className="plantilla-aclaracion">
         {plantilla.aclaracion ||
-          "Representación gráfica simplificada con fines didácticos."}
+          "Representación gráfica simplificada."}
       </p>
     </section>
   );

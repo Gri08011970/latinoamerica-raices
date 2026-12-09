@@ -2,11 +2,15 @@ import { useState } from "react";
 
 import especialChamame from "../data/investigaciones/especialChamame";
 
-import ReproductorMusical from "./ReproductorMusical";
-
 import { useAudio } from "../context/AudioContext";
 
 import "../styles/especialChamame.css";
+
+import EstacionKilometro11 from "./EstacionKilometro11";
+
+import EstacionElToro from "./EstacionElToro";
+
+import EstacionMiHuella from "./EstacionMiHuella";
 
 function EspecialChamame() {
   const [estacionActiva, setEstacionActiva] = useState(null);
@@ -29,29 +33,7 @@ function EspecialChamame() {
     <div className="especial-chamame">
       {!estacionActiva ? (
         <>
-          <header className="especial-portada">
-            <span className="especial-etiqueta">
-              ARGENTINA · ESPECIAL CHAMAMÉ
-            </span>
-
-            <div className="especial-ornamento">
-              ─────── ✦ ───────
-            </div>
-
-            <h2>{especialChamame.titulo}</h2>
-
-            <p className="especial-subtitulo">
-              {especialChamame.subtitulo}
-            </p>
-
-            <p className="especial-introduccion">
-              {especialChamame.introduccion}
-            </p>
-
-            <div className="especial-ornamento">
-              ─────── ✦ ───────
-            </div>
-          </header>
+          
 
           <div className="especial-estaciones">
             {especialChamame.estaciones.map((estacion) => (
@@ -69,7 +51,7 @@ function EspecialChamame() {
                     <img
                       src={`${import.meta.env.BASE_URL}${estacion.imagen.replace(
                         /^\/+/,
-                        ""
+                        "",
                       )}`}
                       alt={estacion.titulo}
                     />
@@ -88,9 +70,7 @@ function EspecialChamame() {
                   <p>{estacion.descripcion}</p>
                 </div>
 
-                <span className="especial-flecha">
-                  →
-                </span>
+                <span className="especial-flecha">→</span>
               </button>
             ))}
           </div>
@@ -98,23 +78,18 @@ function EspecialChamame() {
           <footer className="especial-firma">
             <span>✦</span>
 
-            <p>
-              Porque nuestras raíces también cuentan
-              nuestra propia historia.
-            </p>
+           
 
             <strong>Sofía Jimenez</strong>
           </footer>
         </>
-      ) : (
-        <section className="especial-detalle">
-          <button
-            type="button"
-            className="pais-volver"
-            onClick={volver}
-          >
-            ← Volver al Especial Chamamé
-          </button>
+        ) : (
+  <>
+    <button type="button" className="pais-volver" onClick={volver}>
+      ← Volver al Especial Chamamé
+    </button>
+
+    <section className="especial-detalle">
 
           <span className="especial-numero">
             ESTACIÓN {estacionActiva.numero}
@@ -124,20 +99,13 @@ function EspecialChamame() {
 
           <p>{estacionActiva.descripcion}</p>
 
-          {estacionActiva.id === "kilometro11" && (
-            <ReproductorMusical
-              musica={{
-                titulo: "Escuchamos Kilómetro 11",
-                nombre: "Kilómetro 11",
-                descripcion:
-                  "Una invitación a descubrir la sensibilidad musical del chamamé.",
-                audio: "/audio/argentina/kilometro11.mp3",
-                duracion: "Escuchar obra",
-                credito: "Música: Tránsito Cocomarola",
-              }}
-            />
-          )}
-        </section>
+          {estacionActiva.id === "kilometro11" && <EstacionKilometro11 />}
+
+          {estacionActiva.id === "eltoro" && <EstacionElToro />}
+
+          {estacionActiva.id === "creacion" && <EstacionMiHuella />}
+               </section>
+        </>
       )}
     </div>
   );

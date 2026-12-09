@@ -3,13 +3,16 @@ import { useState } from "react";
 import Inicio from "./pages/Inicio";
 import Viaje from "./pages/Viaje";
 import Pais from "./pages/Pais";
+import GuiaViaje from "./pages/GuiaViaje";
+import CorrespondenciaConsigna from "./pages/CorrespondenciaConsigna";
+import Bibliografia from "./pages/Bibliografia";
 
 import {
   AudioProvider,
   useAudio,
 } from "./context/AudioContext";
 
-function Aplicacion() {
+function Aplicacion() { 
   const [pantalla, setPantalla] = useState("inicio");
 
   const [paisSeleccionado, setPaisSeleccionado] =
@@ -30,8 +33,8 @@ function Aplicacion() {
     setPaisSeleccionado(pais);
 
     iniciarAmbiente(
-  `${import.meta.env.BASE_URL}audio/${pais.id}/ambiental.mp3`
-);
+      `${import.meta.env.BASE_URL}audio/${pais.id}/ambiental.mp3`
+    );
 
     navegar("pais");
   }
@@ -40,10 +43,37 @@ function Aplicacion() {
     return (
       <Inicio
         onComenzar={() => navegar("viaje")}
+        onGuia={() => navegar("guia")}
+        onConsigna={() => navegar("consigna")}
+        onBibliografia={() => navegar("bibliografia")}
       />
     );
   }
 
+  if (pantalla === "guia") {
+    return (
+      <GuiaViaje
+        onVolver={() => navegar("inicio")}
+        onComenzar={() => navegar("viaje")}
+      />
+    );
+  }
+
+  if (pantalla === "consigna") {
+    return (
+      <CorrespondenciaConsigna
+        onVolver={() => navegar("inicio")}
+      />
+    );
+  }
+
+if (pantalla === "bibliografia") {
+  return (
+    <Bibliografia
+      onVolver={() => navegar("inicio")}
+    />
+  );
+}
   if (pantalla === "viaje") {
     return (
       <Viaje
@@ -53,11 +83,22 @@ function Aplicacion() {
     );
   }
 
+  if (pantalla === "pais" && paisSeleccionado) {
+    return (
+      <Pais
+        key={paisSeleccionado.id}
+        pais={paisSeleccionado}
+        onVolver={() => navegar("viaje")}
+      />
+    );
+  }
+
   return (
-    <Pais
-      key={paisSeleccionado.id}
-      pais={paisSeleccionado}
-      onVolver={() => navegar("viaje")}
+    <Inicio
+      onComenzar={() => navegar("viaje")}
+      onGuia={() => navegar("guia")}
+      onConsigna={() => navegar("consigna")}
+      onBibliografia={() => navegar("bibliografia")}
     />
   );
 }

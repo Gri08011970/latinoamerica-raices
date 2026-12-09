@@ -37,7 +37,7 @@ export const cuba = {
   },
 
   musica: {
-    titulo: "Una conversación entre melodía y ritmo",
+    titulo: "",
 
     parrafos: [
       "El son cubano combina el canto, los instrumentos de cuerda y la percusión. Su música presenta un carácter rítmico y bailable.",
@@ -50,10 +50,10 @@ export const cuba = {
     ],
 
     musica: {
-      titulo: "Escuchá el ritmo de Cuba",
+      titulo: "Para escuchar el ritmo de Cuba",
 
       descripcion:
-        "Una invitación a descubrir el carácter alegre y bailable del son cubano a través de una recreación musical inspirada en esta tradición.",
+        "",
 
       nombre: "Ritmo de Cuba",
 
@@ -61,11 +61,8 @@ export const cuba = {
 
       audio: "/audio/cuba/ritmo-cubano.mp3",
 
-      credito:
-        "Recreación musical generada mediante inteligencia artificial · Pixabay",
-
-      fuente:
-        "https://pixabay.com/es/music/lat%C3%ADn-ritmo-de-cuba-son-cubano-tradicional-503313/",
+     
+      
     },
   },
 
@@ -176,7 +173,7 @@ export const cuba = {
       descripcion:
         "La conexión entre los bailarines y el acompañamiento musical.",
       credito:
-        "Imagen ilustrativa. Fuente original y género de danza pendientes de verificación.",
+        ".",
     },
 
     pasos: [
@@ -275,7 +272,7 @@ export const cuba = {
   ],
 
   aclaracion:
-    "Propuesta coreográfica didáctica. Las flechas indican los desplazamientos y giros. No constituye una notación coreográfica oficial del son cubano.",
+    ".",
 },
   },
 
@@ -323,7 +320,7 @@ export const cuba = {
     titulo: "Cuba en movimiento",
 
     parrafos: [
-      "A través de estas producciones audiovisuales podemos reconocer la relación entre los instrumentos, el canto, el ritmo y la danza, y comprender la importancia del son cubano como expresión de identidad cultural.",
+      "En estas producciones audiovisuales se pueden ver la relación entre los instrumentos, el canto, el ritmo y la danza, y comprender la importancia del son cubano como expresión de identidad cultural.",
     ],
 
     enlaces: [

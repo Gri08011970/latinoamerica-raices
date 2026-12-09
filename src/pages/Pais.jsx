@@ -21,28 +21,28 @@ const secciones = [
     id: "territorio",
     icono: "🌎",
     titulo: "Territorio y raíces",
-    descripcion: "Descubrimos dónde nació este ritmo.",
+    descripcion: "Dónde nació este ritmo.",
     color: "#304C3C",
   },
   {
     id: "historia",
     icono: "📜",
     titulo: "Historia y origen",
-    descripcion: "Un viaje hacia sus orígenes culturales.",
+    descripcion: "Orígenes culturales.",
     color: "#B95335",
   },
   {
     id: "musica",
     icono: "🎶",
     titulo: "Música y ritmo",
-    descripcion: "Conocemos su identidad musical.",
+    descripcion: "Identidad musical.",
     color: "#287C78",
   },
   {
     id: "instrumentos",
     icono: "🪇",
     titulo: "Instrumentos musicales",
-    descripcion: "Los sonidos que cuentan su historia.",
+    descripcion: "Escuchá cada instrumento.",
     color: "#D6A13D",
   },
   {
@@ -62,7 +62,7 @@ const secciones = [
   {
     id: "vigencia",
     icono: "🎉",
-    titulo: "Una tradición viva",
+    titulo: "Vigencia",
     descripcion: "Celebraciones y manifestaciones actuales.",
     color: "#D6A13D",
   },
@@ -159,9 +159,7 @@ function Pais({ pais, onVolver }) {
                     ─────── ✦ ───────
                   </div>
 
-                  <span className="argentina-bienvenida-etiqueta">
-                    EL REGRESO A CASA
-                  </span>
+                  
 
                   <blockquote>
                     Hay músicas que nos invitan a viajar y otras que, desde el
@@ -176,10 +174,7 @@ function Pais({ pais, onVolver }) {
             </header>
 
             <section className="pais-explorar">
-              <h2>Descubrí su cultura</h2>
-
-              <p>Elegí qué aspecto de esta tradición querés conocer.</p>
-
+              
               <div className="pais-cuadricula">
                 {seccionesPais.map((seccion) => (
                   <TarjetaContenido

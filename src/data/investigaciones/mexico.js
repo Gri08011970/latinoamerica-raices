@@ -143,7 +143,7 @@ export const mexico = {
       imagen: "/imagenes/mexico/danza-ilustrativa.jpg",
       alt: "Representación de una pareja bailando el jarabe tapatío",
       descripcion:
-        "El cortejo, el movimiento de la falda y el sombrero como protagonistas de la danza. Imagen ilustrativa.",
+        "El cortejo, el movimiento de la falda y el sombrero como protagonistas de la danza.",
     },
 
     plantilla: {
@@ -228,7 +228,7 @@ export const mexico = {
       ],
 
       aclaracion:
-        "Secuencia coreográfica simplificada con fines didácticos, inspirada en los movimientos tradicionales del jarabe tapatío.",
+        "Secuencia coreográfica simplificada.",
     },
   },
   vestuario: {
@@ -320,7 +320,7 @@ export const mexico = {
     titulo: "México en movimiento",
 
     parrafos: [
-      "A través de estas producciones audiovisuales podemos apreciar la relación entre la música, el zapateado, los movimientos corporales y el vestuario, y comprender la importancia del jarabe tapatío y del mariachi como expresiones de la identidad cultural mexicana.",
+      "En estas producciones audiovisuales se pueden apreciar la relación entre la música, el zapateado, los movimientos corporales y el vestuario, y comprender la importancia del jarabe tapatío y del mariachi como expresiones de la identidad cultural mexicana.",
     ],
 
     enlaces: [
